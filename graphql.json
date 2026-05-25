@@ -1,0 +1,81 @@
+{
+  "instructors": [
+    {
+      "id": 1,
+      "name": "Stefanuta Cristina",
+      "specialization": "ski",
+      "experienceYears": 3,
+      "level": "intermediate"
+    },
+    {
+      "id": 2,
+      "name": "Stoia Iulia",
+      "specialization": "snowboard",
+      "experienceYears": 2,
+      "level": "beginner"
+    },
+    {
+      "id": 3,
+      "name": "Avram Laura",
+      "specialization": "snowboard",
+      "experienceYears": 8,
+      "level": "advanced"
+    },
+    {
+      "id": 4,
+      "name": "Pop Marius",
+      "specialization": "ski",
+      "experienceYears": 5,
+      "level": "intermediate"
+    },
+    {
+      "id": 5,
+      "name": "Ionescu Andrei",
+      "specialization": "ski",
+      "experienceYears": 1,
+      "level": "beginner"
+    }
+  ],
+  "trainingSessions": [
+    {
+      "id": 301,
+      "instructor_id": 2,
+      "resort": "Sureanu",
+      "difficulty": "beginner",
+      "price": 110,
+      "availablePlaces": 5
+    },
+    {
+      "id": 302,
+      "instructor_id": 4,
+      "resort": "Paltinis",
+      "difficulty": "intermediate",
+      "price": 190,
+      "availablePlaces": 6
+    },
+    {
+      "id": 303,
+      "instructor_id": 1,
+      "resort": "Straja",
+      "difficulty": "intermediate",
+      "price": 140,
+      "availablePlaces": 3
+    },
+    {
+      "id": 304,
+      "instructor_id": 3,
+      "resort": "Poiana Brasov",
+      "difficulty": "advanced",
+      "price": 115,
+      "availablePlaces": 1
+    },
+    {
+      "id": 305,
+      "instructor_id": 5,
+      "resort": "Transalpina",
+      "difficulty": "beginner",
+      "price": 95,
+      "availablePlaces": 9
+    }
+  ]
+}

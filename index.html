@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head><title>Magazin Snowboard AI</title></head>
+<body>
+<h2>Intreaba Asistentul AI</h2>
+<input type="text" id="userPrompt" style="width: 300px;" placeholder="Ex: Ce detalii ai despre placa cu ID 1?">
+<button onclick="trimitePrompt()">Intreaba</button>
+<div id="raspuns" style="margin-top: 20px; border: 1px solid #ccc; padding: 10px;"></div>
+
+<script>
+    function trimitePrompt() {
+        const prompt = document.getElementById('userPrompt').value;
+        document.getElementById('raspuns').innerText = "Se proceseaza...";
+
+        fetch(`mcpClient.php?prompt=${encodeURIComponent(prompt)}`)
+            .then(res => res.text())
+            .then(data => {
+                document.getElementById('raspuns').innerText = data;
+            });
+    }
+</script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+@prefix ex: <http://ecoski.local/resource/> .
+@prefix schema: <https://schema.org/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Paltinis a schema:SkiResort ;
+    schema:name "Paltinis Arena" ;
+    schema:address "DJ 106A, Sibiu" ;
+    schema:description "Reliability: medium" ;
+    schema:keywords "family" ;
+    schema:openingHours "09:00-17:00" ;
+    schema:offers ex:OfferPaltinisSki .
+
+ex:Straja a schema:SkiResort ;
+    schema:name "Ski Straja" ;
+    schema:address "Statiunea Straja" ;
+    schema:description "Reliability: high" ;
+    schema:keywords "mixed" ;
+    schema:openingHours "09:00-21:00" ;
+    schema:offers ex:OfferStrajaHelmet .
+
+ex:Voineasa a schema:SkiResort ;
+    schema:name "Transalpina Ski Resort" ;
+    schema:address "Obarsia Lotrului" ;
+    schema:description "Reliability: high" ;
+    schema:keywords "advanced" ;
+    schema:openingHours "09:30-16:30" ;
+    schema:offers ex:OfferVoineasaSnowboard .
+
+ex:PoianaBrasov a schema:SkiResort ;
+    schema:name "Poiana Brasov Ski Resort" ;
+    schema:address "Strada Poiana Soarelui Nr 229" ;
+    schema:description "Reliability: medium" ;
+    schema:keywords "touristic" ;
+    schema:openingHours "12:30-21:30" ;
+    schema:offers ex:OfferPoianaBoots .
+
+ex:OfferPaltinisSki a schema:Offer ;
+    schema:name "Pachet ski Rossignol" ;
+    schema:price "60"^^xsd:decimal ;
+    schema:priceCurrency "RON" ;
+    schema:availability schema:InStock .
+
+ex:OfferStrajaHelmet a schema:Offer ;
+    schema:name "Casca Atomic" ;
+    schema:price "30"^^xsd:decimal ;
+    schema:priceCurrency "RON" ;
+    schema:availability schema:InStock .
+
+ex:OfferVoineasaSnowboard a schema:Offer ;
+    schema:name "Snowboard Burton" ;
+    schema:price "150"^^xsd:decimal ;
+    schema:priceCurrency "RON" ;
+    schema:availability schema:OutOfStock .
+
+ex:OfferPoianaBoots a schema:Offer ;
+    schema:name "Clapari Lange" ;
+    schema:price "50"^^xsd:decimal ;
+    schema:priceCurrency "RON" ;
+    schema:availability schema:InStock .

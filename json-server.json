@@ -1,0 +1,120 @@
+{
+  "rentalCentres": [
+    {
+      "id": 1,
+      "name": "Paltinis Arena",
+      "resort": "Paltinis",
+      "address": "DJ 106A, 550001 Paltinis",
+      "schedule": "09:00-17:00"
+    },
+    {
+      "id": 2,
+      "name": "Ski Straja",
+      "resort": "Straja",
+      "address": "Statiunea Straja, 335600",
+      "schedule": "09:00-21:00"
+    },
+    {
+      "id": 3,
+      "name": "Transalpina Ski Resort",
+      "resort": "Voineasa",
+      "address": "247750 Obarsia Lotrului",
+      "schedule": "09:30-16:30"
+    },
+    {
+      "id": 4,
+      "name": "Poiana Brasov Ski Resort",
+      "resort": "Poiana Brasov",
+      "address": "Strada Poiana Soarelui Nr 229",
+      "schedule": "12:30-21:30"
+    },
+    {
+      "id": 5,
+      "name": "Ski Borsa",
+      "resort": "Borsa",
+      "address": "Strada Libertatii 44 ",
+      "schedule": "08:00-16:00"
+    },
+    {
+      "id": 6,
+      "name": "Sureanu Sport Center",
+      "resort": "Sureanu",
+      "address": "DJ709K, Tau Bistra",
+      "schedule": "08:30-16:30"
+    }
+  ],
+  "equipments": [
+    {
+      "id": 201,
+      "rentalCentreId": 1,
+      "type": "ski",
+      "brand": "Rossignol",
+      "size": "160",
+      "dailyPrice": 60,
+      "status": "reserved"
+    },
+    {
+      "id": 202,
+      "rentalCentreId": 2,
+      "type": "boots",
+      "brand": "Salomon",
+      "size": "40",
+      "dailyPrice": 40,
+      "status": "available"
+    },
+    {
+      "id": 203,
+      "rentalCentreId": 2,
+      "type": "helmet",
+      "brand": "Atomic",
+      "size": "S",
+      "dailyPrice": 30,
+      "status": "available"
+    },
+    {
+      "id": 204,
+      "rentalCentreId": 3,
+      "type": "snowboard",
+      "brand": "Burton",
+      "size": "156",
+      "dailyPrice": 150,
+      "status": "reserved"
+    },
+    {
+      "id": 205,
+      "rentalCentreId": 3,
+      "type": "ski",
+      "brand": "Fischer",
+      "size": "145",
+      "dailyPrice": 75,
+      "status": "reserved"
+    },
+    {
+      "id": 206,
+      "rentalCentreId": 4,
+      "type": "boots",
+      "brand": "Lange",
+      "size": "45",
+      "dailyPrice": 50,
+      "status": "available"
+    },
+    {
+      "id": 207,
+      "rentalCentreId": 5,
+      "type": "helmet",
+      "brand": "Fischer",
+      "size": "M",
+      "dailyPrice": 45,
+      "status": "reserved"
+    },
+    {
+      "id": 208,
+      "rentalCentreId": 6,
+      "type": "snowboard",
+      "brand": "Nitro",
+      "size": "165",
+      "dailyPrice": 115,
+      "status": "reserved"
+    }
+  ]
+}
